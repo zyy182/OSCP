@@ -1,0 +1,38 @@
+This repository contains original code for OSCP (Ordered State-Change Prediction)
+licensed under the Apache License, Version 2.0 (see LICENSE), together with
+third-party components that remain subject to their respective licenses:
+
+1. verl (Apache-2.0)
+   Copyright 2023-2024 Bytedance Ltd. and/or its affiliates.
+   https://github.com/volcengine/verl
+
+2. verl-agent / GiGPO (Apache-2.0)
+   Copyright 2025 Nanyang Technological University (NTU), Singapore and the verl-agent team.
+   https://github.com/langfengQ/verl-agent
+
+3. ALFWorld environment package (MIT License)
+   Location: agent_system/environments/env_package/alfworld/
+   Copyright (c) 2020 Mohit Shridhar, Xingdi Yuan, Marc-Alexandre Côté, Yonatan Bisk,
+   Adam Trischler, and Matthew Hausknecht.
+   https://github.com/alfworld/alfworld
+   (Note: This distribution omits the upstream ALFWorld GPL-2.0 C ff_planner directory.)
+
+4. WebShop environment package (MIT License)
+   Location: agent_system/environments/env_package/webshop/
+   Copyright (c) 2022 Shunyu Yao, Howard Chen, John Yang, and Karthik Narasimhan.
+   https://github.com/princeton-nlp/WebShop
+
+5. PaW (Policy-WorldModel-Agent) baseline components (Apache-2.0)
+   https://github.com/ColinLu50/Policy-WorldModel-Agent
+
+6. torchtune device utilities (BSD-3-Clause License)
+   Location: verl/utils/device.py
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+   https://github.com/pytorch/torchtune
+
+7. Additional bundled upstream components inherited from verl / verl-agent:
+   - skyrl-gym (MIT License), NovaSkyAI: agent_system/environments/env_package/search/third_party/
+   - gym-sokoban (MIT License): agent_system/environments/env_package/sokoban/
+   - gym-cards (MIT License): agent_system/environments/env_package/gym_cards/
+   - PRIME math/code verification helpers (MIT License): verl/utils/reward_score/prime_*/
+   - Third-party inference engine adapters (Apache-2.0): verl/third_party/{vllm,sglang}/
